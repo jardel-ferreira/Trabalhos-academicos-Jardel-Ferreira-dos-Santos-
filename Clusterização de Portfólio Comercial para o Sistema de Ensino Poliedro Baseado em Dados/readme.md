@@ -1,11 +1,10 @@
-
 # Clusterização de Portfólio Comercial — Sistema de Ensino Poliedro
 
 Modelo para apoiar o planejamento comercial: estima quais escolas privadas têm maior afinidade com o Sistema de Ensino Poliedro e as distribui entre consultores, buscando menos deslocamento e um potencial mínimo de venda para cada carteira.
 
 Trabalho em grupo da disciplina *Resolução de Problemas via Modelagem Matemática*, do Programa de Pós-Graduação em Pesquisa Operacional ITA/UNIFESP (2025).
 
-> **Sobre os dados:** por serem sensíveis, os dados internos do cliente e os resultados finais não são publicados. O repositório tem como foco o código das análises.
+> **Sobre os dados:** por serem sensíveis, os dados internos do cliente e as bases e a alocação final não são publicadas. O repositório traz o código das análises e o relatório do trabalho.
 
 ## Problema
 
@@ -24,6 +23,10 @@ A divisão de carteiras e rotas dependia principalmente do conhecimento empíric
 - Problema com cerca de 1,2 milhão de variáveis de decisão.
 - Cenários de cobertura de 10%, 30% e 95%: com cobertura menor, o modelo prioriza escolas de maior potencial.
 - No cenário analisado de 30%, o potencial total ficou muito próximo entre os consultores comparados.
+
+## Relatório completo
+
+A fundamentação, a metodologia e os resultados completos estão em [Trabalho final - 2.pdf](<Trabalho final - 2.pdf>).
 
 ## Tecnologias
 
